@@ -6,7 +6,7 @@ Il tuo compito è quello di
 3. Tenere traccia delle spese e rendicontarle
 4. Avere un'idea del denaro che si può spendere per un evento. 
 
-### In caso di bonifico
+### In caso di _bonifico_
 Il tesoriere può fare un bonifico nei due seguenti casi
 1. Un membro ha fatto una spesa per i PONYS e presenta una **ricevuta**
 2. Qualcuno che eroga un prodotto o servizio per i ponys ed eroga una **fattura**.
@@ -20,3 +20,6 @@ Teoricamente anche una persona che non sia membro PONYS può anticipare una spes
 
 ## In caso di _Accredito di donazioni sul conto_
 I PONYS sono un'associazione senza scopo di lucro. Questo vuol dire che **non possiamo** offrire, come associazione, un servizio retribuito. 
+
+## In caso di _pagamento diretto con carta_
+Questo può essere effettuato dal presidente, che detiene la carta, o da persona delegata dallo stesso, che acquista il bene o il resvizio per l'associazione. Tutte le spese con carta devono essere rendicontate proprio come i rimborsi, e valgono tuttte le regole di cui sopra
