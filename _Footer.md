@@ -18,8 +18,13 @@ Nel caso in cui una fattura sia intestata a un membro PONYS che anticipa una spe
 Specie nel caso di ricevute, può capitare che alcuni negozi riportino diciture come "Reparto X" oppure "Varie". Questo tipo di ricevuta **non è adatta**: il senso di questo sbatti degli scontrini è potere in modo chiaro capire _in cosa_ siano spesi i soldi dell'associazione. Si può fare eccezione a questa regola se il negozio vende prodotti ben specifici: se compro qualcosa dalla "Panetteria Anima e Core", "Enoteca da Mario" o ancora "Fior di Frutta - Furttivendolo" è sufficientemente chiaro in cosa ho speso i soldi dell'associazione. In caso di dubbio si chiede a riunione se i PONYS approvino il rimborso.
 Teoricamente anche una persona che non sia membro PONYS può anticipare una spesa, ma naturalmente deve esssere una persona fidata, per cui sappiamo che ha speso quei soldi per acquistare qualcosa di effettivamente utile per noi. 
 
-## In caso di _Accredito di donazioni sul conto_
-I PONYS sono un'associazione senza scopo di lucro. Questo vuol dire che **non possiamo** offrire, come associazione, un servizio retribuito. 
+## In caso di _Accrediti sul conto_
+I PONYS sono un'associazione senza scopo di lucro. Questo vuol dire che **non possiamo** offrire, come associazione, un servizio retribuito. Possiamo tuttavia accettare 
+1. Donazioni da enti
+2. Finanziamenti da associazioni (INFN, Unina...)
+3. Donazioni da privati 
+4. Pagamenti per prodotti che acquisteremo per eventi.
+Se richiesto, i PONYS possono rilasciare una ricevuta di pagamento, con firma del presidente in carica, che ha validità legale.
 
 ## In caso di _pagamento diretto con carta_
 Questo può essere effettuato dal presidente, che detiene la carta, o da persona delegata dallo stesso, che acquista il bene o il resvizio per l'associazione. Tutte le spese con carta devono essere rendicontate proprio come i rimborsi, e valgono tuttte le regole di cui sopra
