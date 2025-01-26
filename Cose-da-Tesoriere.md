@@ -30,4 +30,6 @@ Se richiesto, i PONYS possono rilasciare una ricevuta di pagamento, con firma de
 Questo può essere effettuato dal presidente, che detiene la carta, o da persona delegata dallo stesso, che acquista il bene o il resvizio per l'associazione. Tutte le spese con carta devono essere rendicontate proprio come i rimborsi, e valgono tuttte le regole di cui sopra
 
 ## Suggerimenti ed annotazioni finali
-
+1. Fai la scansione di recevute/fatture subito e tienile in un cloud, ordinato per eventi.
+2. Metti quanto prima le ricevute nel raccoglitore. 
+3. Organizza sia sul cloud che nel raccoglitore le ricevute per evento.
