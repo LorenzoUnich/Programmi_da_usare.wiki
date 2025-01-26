@@ -1,4 +1,4 @@
-##  Cose da tesorierie
+#  Cose da tesorierie
 Un po' di appunti per come comportarsi da tesoriere. 
 Il tuo compito è quello di 
 1. Gestire le spese dei PONYS 
@@ -6,7 +6,7 @@ Il tuo compito è quello di
 3. Tenere traccia delle spese e rendicontarle
 4. Avere un'idea del denaro che si può spendere per un evento. 
 
-### In caso di _bonifico_
+## In caso di _bonifico_
 Il tesoriere può fare un bonifico nei due seguenti casi
 1. Un membro ha fatto una spesa per i PONYS e presenta una **ricevuta**
 2. Qualcuno che eroga un prodotto o servizio per i ponys ed eroga una **fattura**.
