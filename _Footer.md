@@ -11,9 +11,11 @@ Il tesoriere può fare un bonifico nei due seguenti casi
 1. Un membro ha fatto una spesa per i PONYS e presenta una **ricevuta**
 2. Qualcuno che eroga un prodotto o servizio per i ponys ed eroga una **fattura**.
 
-**Nota Bene** in entrambi i casi le ricevute e le fatture devono essere dei documenti con una determinata struttura e ufficialità.
-Nel caso di fattura o scontrino devono essere presenti: la data di emissione, il servizio erogato, la ragione sociale/nome del soggetto/esercizio commerciale che eroga la fattura oltre che chiaramente il costo del servizio. 
+> **Nota Bene** in entrambi i casi le ricevute e le fatture devono essere dei documenti con una determinata struttura e ufficialità.
+> Nel caso di fattura o scontrino devono essere presenti: la data di emissione, il servizio erogato, la ragione sociale/nome del soggetto/esercizio commerciale che eroga la fattura oltre che chiaramente il costo del servizio. 
 Nel caso in cui una fattura sia intestata a un membro PONYS che anticipa una spesa per l'associazione si può fare un rimborso. 
 Specie nel caso di ricevute, può capitare che alcuni negozi riportino diciture come "Reparto X" oppure "Varie". Questo tipo di ricevuta **non è adatta**: il senso di questo sbatti degli scontrini è potere in modo chiaro capire _in cosa_ siano spesi i soldi dell'associazione. Si può fare eccezione a questa regola se il negozio vende prodotti ben specifici: se compro qualcosa dalla "Panetteria Anima e Core", "Enoteca da Mario" o ancora "Fior di Frutta - Furttivendolo" è sufficientemente chiaro in cosa ho speso i soldi dell'associazione. In caso di dubbio si chiede a riunione se i PONYS approvino il rimborso.
-
 Teoricamente anche una persona che non sia membro PONYS può anticipare una spesa, ma naturalmente deve esssere una persona fidata, per cui sappiamo che ha speso quei soldi per acquistare qualcosa di effettivamente utile per noi. 
+
+## In caso di _Accredito di donazioni sul conto_
+I PONYS sono un'associazione senza scopo di lucro. Questo vuol dire che **non possiamo** offrire, come associazione, un servizio retribuito. 
