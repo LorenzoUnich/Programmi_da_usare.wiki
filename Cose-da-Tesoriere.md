@@ -28,3 +28,6 @@ Se richiesto, i PONYS possono rilasciare una ricevuta di pagamento, con firma de
 
 ## In caso di _pagamento diretto con carta_
 Questo può essere effettuato dal presidente, che detiene la carta, o da persona delegata dallo stesso, che acquista il bene o il resvizio per l'associazione. Tutte le spese con carta devono essere rendicontate proprio come i rimborsi, e valgono tuttte le regole di cui sopra
+
+## Suggerimenti ed annotazioni finali
+
