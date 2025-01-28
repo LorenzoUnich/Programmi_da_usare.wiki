@@ -28,6 +28,12 @@ Se richiesto, i PONYS possono rilasciare una ricevuta di pagamento, con firma de
 
 ## In caso di _pagamento diretto con carta_
 Questo può essere effettuato dal presidente, che detiene la carta, o da persona delegata dallo stesso, che acquista il bene o il resvizio per l'associazione. Tutte le spese con carta devono essere rendicontate proprio come i rimborsi, e valgono tuttte le regole di cui sopra
+## Cosa i PONYS **non** possono fare
+Ci sono una serie di cose che certamente noi non possiamo fare.
+1. **Pagare in nero** : ossia pagare senza emissione di un documento come fattura o riceuvta; scontato ma vabè ribadiamolo. Questa cosa teoricamente non la può fare nessuno, per legge. Poi vabè il  mondo è un posto allegro pieno di contraddizioni e illegalità; ma questo almeno non deve toccare l'associazione.
+2. **Sponsorizzare persone/aziende/enti**: noi possiamo esporre i loghi degli enti che ci finanziano, ma non possiamo _vendere pubblicità_. Questo perché erogheremmo un servizio, che sarebbe soggetto ad iva. E noi (ad oggi) non siamo in grado di emettere fattura ma solo ricevute
+3. **Emettere fattura**: senza partita iva non possiamo emettere fattura. Questo implica che non possiamo essere, in quanto associazione, retribuiti per fare qualcosa. I singoli PONYS, invece, sono retribuibili (as es. in contesti come conferenze). 
+
 
 ## Suggerimenti ed annotazioni finali
 1. Fai la scansione di recevute/fatture subito e tienile in un cloud, ordinato per eventi.
