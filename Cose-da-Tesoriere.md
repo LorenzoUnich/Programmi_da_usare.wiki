@@ -23,8 +23,9 @@ I PONYS sono un'associazione senza scopo di lucro. Questo vuol dire che **non po
 1. Donazioni da enti
 2. Finanziamenti da associazioni (INFN, Unina...)
 3. Donazioni da privati 
-4. Pagamenti per prodotti che acquisteremo per eventi.
+4. Pagamenti per prodotti/servizi che acquisteremo per eventi. Ad esempio il dipartimento che ci paga le stampe per un determinato evento è una cosa perfettamente lecita.
 Se richiesto, i PONYS possono rilasciare una ricevuta di pagamento, con firma del presidente in carica, che ha validità legale.
+In generale
 
 ## In caso di _pagamento diretto con carta_
 Questo può essere effettuato dal presidente, che detiene la carta, o da persona delegata dallo stesso, che acquista il bene o il resvizio per l'associazione. Tutte le spese con carta devono essere rendicontate proprio come i rimborsi, e valgono tuttte le regole di cui sopra
