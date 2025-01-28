@@ -40,3 +40,5 @@ Ci sono una serie di cose che certamente noi non possiamo fare.
 1. Fai la scansione di recevute/fatture subito e tienile in un cloud, ordinato per eventi.
 2. Metti quanto prima le ricevute nel raccoglitore. 
 3. Organizza sia sul cloud che nel raccoglitore le ricevute per evento.
+
+## Informazioni Bancarie
