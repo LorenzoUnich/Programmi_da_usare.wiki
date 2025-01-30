@@ -58,6 +58,9 @@ Spesso chiaramente quello che ti arriva in entrata è meno del tasso ci cambio, 
 ## To do List che ti lascio da fare
 * Ridiscutere, a seguito dell'assestamento statutario, un nuovo piano bancario
 
-## Informazioni Bancarie
+## Coordinate Bancarie
+Te le chideranno almeno 30 volte, e dovrai controllarle almeno altrettante. 
+Te le metto qua così hai un posto dove trovarle
+
 
 
