@@ -42,7 +42,7 @@ La [SEPA](https://www.bancaditalia.it/compiti/sispaga-mercati/sepa/faq-sepa/faq-
 * Si devono necessariamente fare in banca, di persona. 
 
 > Quindi ad esempio per uno speaker che viene dall'estero si può pensare, se c'è un'associazione americana che paga la conferenza, di far fare direttamente a loro il rimborso, oppure, nel caso fosse possibile offrire direttamente allo speaker qualcosa di già prenotato, spiegandogli la situazione. Quest'ultima cosa va fatta con **molta cautela** e chiedendo a un vecchio, per evitare incidenti diplomaitici. 
-> Una piccola cosa per limitare i danni, è bene fare il bonifico in euro, in modo da evtiarsi almeno una conversione. 
+Una piccola cosa per limitare i danni, nel caso fosse proprio necessario fare questo bonifico, è bene sesguirlo in euro (convertendoti l'importo tu), in modo da evtiarsi almeno una commissione sulla conversione, anche perché, come già detto, quelli di MPS sono dei grandi ladri. Ho capito che hanno rischiato di chiudere per fallimento, però manco a fare così.
 ### Bonifici in entrata
 Spesso chiaramente quello che ti arriva in entrata è meno del tasso ci cambio, a causa di commissioni delle banche. Niente altro di particoalre da sapere sui binifici inentrata
 
@@ -55,4 +55,9 @@ Spesso chiaramente quello che ti arriva in entrata è meno del tasso ci cambio, 
 2. Metti quanto prima le ricevute nel raccoglitore. 
 3. Organizza sia sul cloud che nel raccoglitore le ricevute per evento.
 
+## To do List che ti lascio da fare
+* Ridiscutere, a seguito dell'assestamento statutario, un nuovo piano bancario
+
 ## Informazioni Bancarie
+
+
