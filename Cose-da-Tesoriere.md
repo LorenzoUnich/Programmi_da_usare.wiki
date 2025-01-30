@@ -56,7 +56,7 @@ Spesso chiaramente quello che ti arriva in entrata è meno del tasso ci cambio, 
 3. Organizza sia sul cloud che nel raccoglitore le ricevute per evento.
 
 ## To do List che ti lascio da fare
-* Ridiscutere, a seguito dell'assestamento statutario, un nuovo piano bancario
+* Ridiscutere, a seguito dell'assestamento statutario, un nuovo piano bancario. Quando sarà il tempo, contattami, che io avevo parlato anche con altre banche che mi avevano offerto condizioni piuttosto buone
 
 ## Coordinate Bancarie
 Te le chideranno almeno 30 volte, e dovrai controllarle almeno altrettante. 
