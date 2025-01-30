@@ -36,10 +36,14 @@ Ci sono una serie di cose che certamente noi non possiamo fare.
 3. **Emettere fattura**: senza partita iva non possiamo emettere fattura. Questo implica che non possiamo essere, in quanto associazione, retribuiti per fare qualcosa. I singoli PONYS, invece, sono retribuibili (as es. in contesti come conferenze). 
 
 ## In caso di _Bonifici SEPA ed extra SEPA_
+### Bonifici in uscita
 La [SEPA](https://www.bancaditalia.it/compiti/sispaga-mercati/sepa/faq-sepa/faq-sepa.html) è un area geografica in cui i pagamenti elettronici da un conto a un altro sono facilitati. Per dirla in due parole, è un inisieme di paesi per cui fare un bonifico verso un conto di uno di questi o verso un conto italiano ha le stesse condizioni. MPS, almeno ad oggi che scrivo questa wiki, ti fa selezionare il paese verso il quale fai il bonifico, ma oltre questo, non cambia nulla. Questi paesi sono tutti quelli dell'UE più qualcun altro. I paesi con cui **abitualmente ** interagiamo sono nell'area SEPA, con una **grande eccezione: gli USA**. Questa cosa causa qualche difficoltà in più, quando dobbiamo interagire con persone con conti statunitensi (e vabè, quindi in generale extra SEPA). In generale bisogna evitare, quando si può, di fare bonifici verso conti extra SEPA, per due motivi molto banali
 * Hanno delle commissioni ** davvero alte**: parliamo di 70 € solo per mandare un pagamento, più commissioni di cambio, più commissione della banca (quei ladri di MPS maledetti)
 * Si devono necessariamente fare in banca, di persona. 
-
+Quindi ad esempio per uno speaker che viene dall'estero si può pensare, se c'è un'associazione americana che paga la conferenza, di far fare direttamente a loro il rimborso, oppure, nel caso fosse possibile offrire direttamente allo speaker qualcosa di già prenotato, spiegandogli la situazione. Quest'ultima cosa va fatta con **molta cautela** e chiedendo a un vecchio, per evitare incidenti diplomaitici. 
+Una piccola cosa per limitare i danni, è bene fare il bonifico in euro, in modo da evtiarsi almeno una conversione. 
+### Bonifici in entrata
+Spesso chiaramente quello che ti arriva in entrata è meno del tasso ci cambio, a causa di commissioni delle banche. Niente altro di particoalre da sapere sui binifici inentrata
 
 ## In caso di _bug del sito durante un bonfico_
 
