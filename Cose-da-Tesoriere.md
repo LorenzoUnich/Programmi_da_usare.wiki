@@ -35,6 +35,12 @@ Ci sono una serie di cose che certamente noi non possiamo fare.
 2. **Sponsorizzare persone/aziende/enti**: noi possiamo esporre i loghi degli enti che ci finanziano, ma non possiamo _vendere pubblicità_. Questo perché erogheremmo un servizio, che sarebbe soggetto ad iva. E noi (ad oggi) non siamo in grado di emettere fattura ma solo ricevute
 3. **Emettere fattura**: senza partita iva non possiamo emettere fattura. Questo implica che non possiamo essere, in quanto associazione, retribuiti per fare qualcosa. I singoli PONYS, invece, sono retribuibili (as es. in contesti come conferenze). 
 
+## In caso di _Bonifici SEPA ed extra SEPA_
+La SEPA [^note] è un area geografica in cui i pagamenti elettronici da un conto a un altro sono facilitati. Per dirla in due parole, è un inisieme di paesi per cui fare un bonifico verso un conto di uno di questi o verso un conto italiano ha le stesse condizioni. MPS, almeno ad oggi che scrivo questa wiki, ti fa selezionare il paese verso il quale fai il bonifico, ma oltre questo, non cambia nulla. S
+
+## In caso di _bug del sito durante un bonfico_
+
+
 
 ## Suggerimenti ed annotazioni finali
 1. Fai la scansione di recevute/fatture subito e tienile in un cloud, ordinato per eventi.
