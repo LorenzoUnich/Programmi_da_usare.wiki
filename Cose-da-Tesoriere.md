@@ -47,7 +47,7 @@ Una piccola cosa per limitare i danni, nel caso fosse proprio necessario fare qu
 Spesso chiaramente quello che ti arriva in entrata è meno del tasso ci cambio, a causa di commissioni delle banche. Niente altro di particoalre da sapere sui binifici inentrata
 
 ## In caso di _bug del sito durante un bonfico_
-
+** Nota bene** a volte il sito (sto scherzetto lo fa da browser a volte) dà un messaggio di errore (del tipo una x rossa generica con un banner vuoto). Potresti pensare ingenuamente che implica che il bonifico non si andato a buon fine. Che stupidino che sei! In realtà è l'app che non ho capito che chitemmuorto ha passato. Comunque prima di rifare, sbuffando, il bonifico, controlla sui movimenti. Questo è un altro motivo per me per cambiare MPS.
 
 
 ## Suggerimenti ed annotazioni finali
@@ -56,11 +56,19 @@ Spesso chiaramente quello che ti arriva in entrata è meno del tasso ci cambio, 
 3. Organizza sia sul cloud che nel raccoglitore le ricevute per evento.
 
 ## To do List che ti lascio da fare
-* Ridiscutere, a seguito dell'assestamento statutario, un nuovo piano bancario. Quando sarà il tempo, contattami, che io avevo parlato anche con altre banche che mi avevano offerto condizioni piuttosto buone
+* Ridiscutere, a seguito dell'assestamento statutario, un nuovo piano bancario. Quando sarà il tempo, contattami, che io avevo parlato anche con altre banche che mi avevano offerto condizioni piuttosto buone. Comunque quando si farà lo statuto ne riparleremo...
 
 ## Coordinate Bancarie
 Te le chideranno almeno 30 volte, e dovrai controllarle almeno altrettante. 
 Te le metto qua così hai un posto dove trovarle
+
+Ponys Physics And Optics Naples Young students
+
+IT32O0103003406000001615601
+  
+BIC/SWIFT: PASCITM1NA6
+
+Sede: Viale di Augusto 142/B/144, Napoli, 80125 ,Italia
 
 
 
