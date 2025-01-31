@@ -50,10 +50,7 @@ Spesso chiaramente quello che ti arriva in entrata è meno del tasso ci cambio, 
 **Nota bene** a volte il sito (sto scherzetto lo fa da browser a volte) dà un messaggio di errore (del tipo una x rossa generica con un banner vuoto). Potresti pensare ingenuamente che implica che il bonifico non si andato a buon fine. Che stupidino che sei! In realtà è l'app che non ho capito che chitemmuorto ha passato. Comunque prima di rifare, sbuffando, il bonifico, controlla sui movimenti. Questo è un altro motivo per me per cambiare MPS.
 
 
-## Suggerimenti ed annotazioni finali
-1. Fai la scansione di recevute/fatture subito e tienile in un cloud, ordinato per eventi.
-2. Metti quanto prima le ricevute nel raccoglitore. 
-3. Organizza sia sul cloud che nel raccoglitore le ricevute per evento.
+
 
 ## To do List che ti lascio da fare
 * Ridiscutere, a seguito dell'assestamento statutario, un nuovo piano bancario. Quando sarà il tempo, contattami, che io avevo parlato anche con altre banche che mi avevano offerto condizioni piuttosto buone. Comunque quando si farà lo statuto ne riparleremo...
@@ -69,6 +66,10 @@ IT32O0103003406000001615601
 BIC/SWIFT: PASCITM1NA6
 
 Sede: Viale di Augusto 142/B/144, Napoli, 80125 ,Italia
-
+## Suggerimenti ed annotazioni finali
+1. Fai la scansione di recevute/fatture subito e tienile in un cloud, ordinato per eventi.
+2. Metti quanto prima le ricevute nel raccoglitore. 
+3. Organizza sia sul cloud che nel raccoglitore le ricevute per evento.
+4. Sii paziente, alcune persone ti chiederanno 500 volte di rispiegargli come possono essere rimborsati o come possono comprare le cose.
 
 
