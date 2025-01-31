@@ -47,7 +47,7 @@ Una piccola cosa per limitare i danni, nel caso fosse proprio necessario fare qu
 Spesso chiaramente quello che ti arriva in entrata è meno del tasso ci cambio, a causa di commissioni delle banche. Niente altro di particoalre da sapere sui binifici inentrata
 
 ## In caso di _bug del sito durante un bonfico_
-** Nota bene ** a volte il sito (sto scherzetto lo fa da browser a volte) dà un messaggio di errore (del tipo una x rossa generica con un banner vuoto). Potresti pensare ingenuamente che implica che il bonifico non si andato a buon fine. Che stupidino che sei! In realtà è l'app che non ho capito che chitemmuorto ha passato. Comunque prima di rifare, sbuffando, il bonifico, controlla sui movimenti. Questo è un altro motivo per me per cambiare MPS.
+**Nota bene** a volte il sito (sto scherzetto lo fa da browser a volte) dà un messaggio di errore (del tipo una x rossa generica con un banner vuoto). Potresti pensare ingenuamente che implica che il bonifico non si andato a buon fine. Che stupidino che sei! In realtà è l'app che non ho capito che chitemmuorto ha passato. Comunque prima di rifare, sbuffando, il bonifico, controlla sui movimenti. Questo è un altro motivo per me per cambiare MPS.
 
 
 ## Suggerimenti ed annotazioni finali
