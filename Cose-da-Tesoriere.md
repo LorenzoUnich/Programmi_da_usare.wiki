@@ -16,7 +16,9 @@ Il tesoriere può fare un bonifico nei due seguenti casi
 
 Nel caso in cui una fattura sia intestata a un membro PONYS che anticipa una spesa per l'associazione si può fare un rimborso. 
 Specie nel caso di ricevute, può capitare che alcuni negozi riportino diciture come "Reparto X" oppure "Varie". Questo tipo di ricevuta **non è adatta**: il senso di questo sbatti degli scontrini è potere in modo chiaro capire _in cosa_ siano spesi i soldi dell'associazione. Si può fare eccezione a questa regola se il negozio vende prodotti ben specifici: se compro qualcosa dalla "Panetteria Anima e Core", "Enoteca da Mario" o ancora "Fior di Frutta - Furttivendolo" è sufficientemente chiaro in cosa ho speso i soldi dell'associazione. In caso di dubbio si chiede a riunione se i PONYS approvino il rimborso.
-**Per ricevute e bonifici vanno sempre conservati un originale, spillata poi ad una copia della stessa**.
+
+**Per ricevute e fatture vanno sempre conservati l'originale, spillata poi ad una copia della stessa**.
+
 Teoricamente anche una persona che non sia membro PONYS può anticipare una spesa, ma naturalmente deve esssere una persona fidata, per cui sappiamo che ha speso quei soldi per acquistare qualcosa di effettivamente utile per noi. 
 
 ## In caso di _Accrediti sul conto_
