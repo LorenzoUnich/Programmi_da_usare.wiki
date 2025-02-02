@@ -31,12 +31,13 @@ Se richiesto, i PONYS possono rilasciare una ricevuta di pagamento, con firma de
 In generale meglio evitare donazioni, perché possono sembrare un po' sospette. I finanziamenti possono avvenire attraverso le note di debito. 
 
 ## In caso di _pagamento diretto con carta_
-Questo può essere effettuato dal presidente, che detiene la carta, o da persona delegata dallo stesso, che acquista il bene o il resvizio per l'associazione. Tutte le spese con carta devono essere rendicontate proprio come i rimborsi, e valgono tuttte le regole di cui sopra
+Questo può essere effettuato dal presidente, che detiene la carta, o da persona delegata dallo stesso, che acquista il bene o il servizio per l'associazione. Tutte le spese con carta devono essere rendicontate proprio come i rimborsi, e valgono tuttte le regole di cui sopra
 ## Cosa i PONYS **non** possono fare
 Ci sono una serie di cose che certamente noi non possiamo fare.
 1. **Pagare in nero** : ossia pagare senza emissione di un documento come fattura o riceuvta; scontato ma vabè ribadiamolo. Questa cosa teoricamente non la può fare nessuno, per legge. Poi vabè il  mondo è un posto allegro pieno di contraddizioni e illegalità; ma questo almeno non deve toccare l'associazione.
 2. **Sponsorizzare persone/aziende/enti**: noi possiamo esporre i loghi degli enti che ci finanziano, ma non possiamo _vendere pubblicità_. Questo perché erogheremmo un servizio, che sarebbe soggetto ad iva. E noi (ad oggi) non siamo in grado di emettere fattura ma solo ricevute
 3. **Emettere fattura**: senza partita iva non possiamo emettere fattura. Questo implica che non possiamo essere, in quanto associazione, retribuiti per fare qualcosa. I singoli PONYS, invece, sono retribuibili (as es. in contesti come conferenze). 
+4. **Lucrare** : l'associazione non può guadagnare da servizi che offre.
 
 ## In caso di _Bonifici SEPA ed extra SEPA_
 ### Bonifici in uscita
@@ -45,7 +46,7 @@ La [SEPA](https://www.bancaditalia.it/compiti/sispaga-mercati/sepa/faq-sepa/faq-
 * Si devono necessariamente fare in banca, di persona. 
 
 > Quindi ad esempio per uno speaker che viene dall'estero si può pensare, se c'è un'associazione americana che paga la conferenza, di far fare direttamente a loro il rimborso, oppure, nel caso fosse possibile offrire direttamente allo speaker qualcosa di già prenotato, spiegandogli la situazione. Quest'ultima cosa va fatta con **molta cautela** e chiedendo a un vecchio, per evitare incidenti diplomaitici. 
-Una piccola cosa per limitare i danni, nel caso fosse proprio necessario fare questo bonifico, è bene sesguirlo in euro (convertendoti l'importo tu), in modo da evtiarsi almeno una commissione sulla conversione, anche perché, come già detto, quelli di MPS sono dei grandi ladri. Ho capito che hanno rischiato di chiudere per fallimento, però manco a fare così.
+Una piccola cosa per limitare i danni, nel caso fosse proprio necessario fare questo bonifico, è bene eseguirlo in euro (convertendoti l'importo tu), in modo da evtiarsi almeno una commissione sulla conversione, anche perché, come già detto, quelli di MPS sono dei grandi ladri. Ho capito che hanno rischiato di chiudere per fallimento, però manco a fare così.
 ### Bonifici in entrata
 Spesso chiaramente quello che ti arriva in entrata è meno del tasso ci cambio, a causa di commissioni delle banche. Niente altro di particoalre da sapere sui binifici inentrata
 
