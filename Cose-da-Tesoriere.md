@@ -16,6 +16,7 @@ Il tesoriere può fare un bonifico nei due seguenti casi
 
 Nel caso in cui una fattura sia intestata a un membro PONYS che anticipa una spesa per l'associazione si può fare un rimborso. 
 Specie nel caso di ricevute, può capitare che alcuni negozi riportino diciture come "Reparto X" oppure "Varie". Questo tipo di ricevuta **non è adatta**: il senso di questo sbatti degli scontrini è potere in modo chiaro capire _in cosa_ siano spesi i soldi dell'associazione. Si può fare eccezione a questa regola se il negozio vende prodotti ben specifici: se compro qualcosa dalla "Panetteria Anima e Core", "Enoteca da Mario" o ancora "Fior di Frutta - Furttivendolo" è sufficientemente chiaro in cosa ho speso i soldi dell'associazione. In caso di dubbio si chiede a riunione se i PONYS approvino il rimborso.
+**Per ricevute e bonifici vanno sempre conservati un originale, spillata poi ad una copia della stessa**.
 Teoricamente anche una persona che non sia membro PONYS può anticipare una spesa, ma naturalmente deve esssere una persona fidata, per cui sappiamo che ha speso quei soldi per acquistare qualcosa di effettivamente utile per noi. 
 
 ## In caso di _Accrediti sul conto_
@@ -47,7 +48,7 @@ Una piccola cosa per limitare i danni, nel caso fosse proprio necessario fare qu
 Spesso chiaramente quello che ti arriva in entrata è meno del tasso ci cambio, a causa di commissioni delle banche. Niente altro di particoalre da sapere sui binifici inentrata
 
 ## In caso di _bug del sito durante un bonfico_
-**Nota bene** a volte il sito (sto scherzetto lo fa da browser a volte) dà un messaggio di errore (del tipo una x rossa generica con un banner vuoto). Potresti pensare ingenuamente che implica che il bonifico non si andato a buon fine. Che stupidino che sei! In realtà è l'app che non ho capito che chitemmuorto ha passato. Comunque prima di rifare, sbuffando, il bonifico, controlla sui movimenti. Questo è un altro motivo per me per cambiare MPS.
+**Nota bene** a volte il sito (sto scherzetto lo fa da browser a volte) dà un messaggio di errore (del tipo una x rossa generica con un banner vuoto) quando arrivi all'ultimo passaggio quando fai un bonifico. Potresti pensare ingenuamente che implica che il bonifico non si andato a buon fine. Che stupidino che sei! In realtà è il sito che non ho capito che chitemmuorto ha passato. Comunque prima di rifare, sbuffando, il bonifico, controlla sui movimenti, perché a volte lo fa a volte no. Questo è un altro motivo per me per cambiare MPS.
 
 
 
