@@ -74,6 +74,8 @@ Sede: Viale di Augusto 142/B/144, Napoli, 80125 ,Italia
 1. Fai la scansione di ricevute/fatture subito e tienile in un cloud, ordinato per eventi.
 2. Metti quanto prima le ricevute nel raccoglitore. 
 3. Organizza sia sul cloud che nel raccoglitore le ricevute per evento.
-4. Sii paziente, alcune persone ti chiederanno 500 volte di rispiegargli come possono essere rimborsati o come possono comprare le cose. Il mondo talvolta è un po' ingiusto...
+4. Altro motivo per cambiare MPS: sono presenti le transazioni solo fino ad un anno prima.
+5. Sii paziente, alcune persone ti chiederanno 500 volte di rispiegargli come possono essere rimborsati o come possono comprare le cose. Il mondo talvolta è un po' ingiusto...
+
 
 
