@@ -25,7 +25,7 @@
 
 15. Struttura iperfine
 
-##Cose per dopo e applicazioni
+## Cose per dopo e applicazioni
 
 
 8. Simmetrie e invarianze + Teorema di Wigner
