@@ -1,14 +1,16 @@
 
-## Feynmann
-1. integrale cammini + Esperimento Aharonov-Bohm
-2. Esperimento di Aharonov-Bohm: tutte le sue versioni
+
 ## Scattering
 
-3. Scattering quantistico (dimostrare d\sigma/\d\omega=mod^2(f(p<-p))
-4. Operatori Moeller e operatori di Scattering
-5. Andamento asintotico autofunzioni scattering
-6. Approssimazione di Born
-7. Teorema ottico
+1. Scattering quantistico (dimostrare d\sigma/\d\omega=mod^2(f(p<-p))
+2. Operatori Moeller e operatori di Scattering
+3. Andamento asintotico autofunzioni scattering
+4. Approssimazione di Born
+5. Teorema ottico
+
+## Feynmann
+6. integrale cammini + Esperimento Aharonov-Bohm
+7. Esperimento di Aharonov-Bohm: tutte le sue versioni
 
 ## Entanglement
 
