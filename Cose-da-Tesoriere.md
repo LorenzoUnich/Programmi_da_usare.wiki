@@ -31,7 +31,7 @@ Se richiesto, i PONYS possono rilasciare una ricevuta di pagamento, con firma de
 In generale meglio evitare donazioni, perché possono sembrare un po' sospette. I finanziamenti possono avvenire attraverso le note di debito. 
 
 ## In caso di _pagamento diretto con carta_
-Questo può essere effettuato dal presidente, che detiene la carta, o da persona delegata dallo stesso, che acquista il bene o il servizio per l'associazione. Tutte le spese con carta devono essere rendicontate proprio come i rimborsi, e valgono tuttte le regole di cui sopra
+Questo può essere effettuato dal presidente, che detiene la carta, o da persona delegata dallo stesso, che acquista il bene o il servizio per l'associazione. Tutte le spese con carta **devono essere rendicontate proprio come i rimborsi**, e valgono tuttte le regole di cui sopra
 ## Cosa i PONYS **non** possono fare
 Ci sono una serie di cose che certamente noi non possiamo fare.
 1. **Pagare in nero** : ossia pagare senza emissione di un documento come fattura o riceuvta; scontato ma vabè ribadiamolo. Questa cosa teoricamente non la può fare nessuno, per legge. Poi vabè il  mondo è un posto allegro pieno di contraddizioni e illegalità; ma questo almeno non deve toccare l'associazione.
