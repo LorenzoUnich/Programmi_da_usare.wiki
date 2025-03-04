@@ -41,14 +41,14 @@ Ci sono una serie di cose che certamente noi non possiamo fare.
 
 ## In caso di _Bonifici SEPA ed extra SEPA_
 ### Bonifici in uscita
-La [SEPA](https://www.bancaditalia.it/compiti/sispaga-mercati/sepa/faq-sepa/faq-sepa.html) è un area geografica in cui i pagamenti elettronici da un conto a un altro sono facilitati. Per dirla in due parole, è un inisieme di paesi per cui fare un bonifico verso un conto di uno di questi o verso un conto italiano ha le stesse condizioni. MPS, almeno ad oggi che scrivo questa wiki, ti fa selezionare il paese verso il quale fai il bonifico, ma oltre questo, non cambia nulla. Questi paesi sono tutti quelli dell'UE più qualcun altro. I paesi con cui abitualmente abbiamo a che fare sono nell'area SEPA, con una **grande eccezione: gli USA**. Questa cosa causa qualche difficoltà in più, quando dobbiamo interagire con persone con conti statunitensi (e vabè, quindi in generale extra SEPA). In generale bisogna evitare, quando si può, di fare bonifici verso conti extra SEPA, per due motivi molto banali
+La [SEPA](https://www.bancaditalia.it/compiti/sispaga-mercati/sepa/faq-sepa/faq-sepa.html) è un area geografica in cui i pagamenti elettronici da un conto a un altro sono facilitati. Per dirla in due parole, è un inisieme di paesi per cui fare un bonifico verso un conto di uno di questi o verso un conto italiano ha le stesse condizioni. MPS, almeno ad oggi che scrivo questa wiki, se devi fare un bonifico in paese SEPA diverso dall'Italia, ti fa selezionare il paese verso il quale fai il bonifico, ma oltre questo, non cambia nulla. Questi paesi sono tutti quelli dell'UE più qualcun altro. I paesi con cui abitualmente abbiamo a che fare sono nell'area SEPA, con una **grande eccezione: gli USA**. Questa cosa causa qualche difficoltà in più, quando dobbiamo interagire con persone con conti statunitensi (e vabè, quindi in generale extra SEPA). In generale bisogna evitare, quando si può, di fare bonifici verso conti extra SEPA, per due motivi molto banali
 * Hanno delle commissioni **davvero alte**: parliamo di 70 € solo per mandare un pagamento, più commissioni di cambio, più commissione della banca (quei ladri di MPS maledetti)
 * Si devono necessariamente fare in banca, di persona. 
 
 > Quindi ad esempio per uno speaker che viene dall'estero si può pensare, se c'è un'associazione americana che paga la conferenza, di far fare direttamente a loro il rimborso, oppure, nel caso fosse possibile offrire direttamente allo speaker qualcosa di già prenotato, spiegandogli la situazione. Quest'ultima cosa va fatta con **molta cautela** e chiedendo a un vecchio, per evitare incidenti diplomaitici. 
 Una piccola cosa per limitare i danni, nel caso fosse proprio necessario fare questo bonifico, è bene eseguirlo in euro (convertendoti l'importo tu), in modo da evtiarsi almeno una commissione sulla conversione, anche perché, come già detto, quelli di MPS sono dei grandi ladri. Ho capito che hanno rischiato di chiudere per fallimento, però manco a fare così.
 ### Bonifici in entrata
-Spesso chiaramente quello che ti arriva in entrata è meno del tasso ci cambio, a causa di commissioni delle banche. Ogni volta che ricevi un bonifco extra sepa c'è una spesa di 44€ (già sai cosa penso di MPS? Ho già detto che sono dei maiali? Anzi no, almeno dai maiali ci fai lo speck e il prosciutto...)
+Spesso chiaramente quello che ti arriva in entrata è meno del tasso di cambio, a causa di commissioni delle banche. Ogni volta che ricevi un bonifco extra sepa c'è una spesa di 44€ (già sai cosa penso di MPS? Ho già detto che sono dei maiali? Anzi no, almeno dai maiali ci fai lo speck e il prosciutto...)
 
 ## In caso di _bug del sito durante un bonfico_
 **Nota bene** a volte il sito (sto scherzetto lo fa da browser a volte) dà un messaggio di errore (del tipo una x rossa generica con un banner vuoto) quando arrivi all'ultimo passaggio quando fai un bonifico. Potresti pensare ingenuamente che implica che il bonifico non si andato a buon fine. Che stupidino che sei! In realtà è il sito che non ho capito che chitemmuorto ha passato. Comunque prima di rifare, sbuffando, il bonifico, controlla sui movimenti, perché a volte lo fa a volte no. Questo è un altro motivo per me per cambiare MPS.
@@ -83,9 +83,9 @@ Quest'anno abbiamo pagato
 * 44 € per ogni bonifico dagli USA (l'anno scorso ne abbiamo avuti 3, solitamente ne abbiamo almeno 2) = 88 €
 * Canone della carta, annuale 19,50€., quindi saliamo a 107,50€
 * Spese di liquidazione 15€/trimestre. Totale 167,50 €.
-* Circa 2 euro a operazione (alcune un po' in più alcune niente, è stato vago) (l'ho già detto che sono dei maiali, anzi no, almeno dai maiali ci fai le braciole oink oink). Quest'anno abbiamo fatto circa 70 operazioni, e 151,15 € di operazioni.
+* Circa 2 euro a operazione (alcune un po' in più alcune niente, è stato vago il direttore della filiale) (l'ho già detto che sono dei maiali, anzi no, almeno dai maiali ci fai le braciole oink oink). Quest'anno abbiamo fatto circa 70 operazioni, e 151,15 € di operazioni.
 * Senza manco contare i soldi per i bonifici. Quest'anno sono stati circa 37 €. 
-* Insomma se devo fare una stima di più o meno quanto spendiamo in un anno normale, direi 320 € circa. Quest'anno ci sono stati anche i soldi di Fazeh, che sono stati una 90ia in più.
+* Insomma se devo fare una stima di più o meno quanto spendiamo in un anno normale, la banca all'effettivo si prende circa 320 €. Quest'anno ci sono stati anche i soldi di Fazeh, che sono stati una 90ia in più.
 
 Su un anno tipo, risperimeremmo qunidi circa 140 €. Sperando di strappare qualche condizione un po' più favorevole. Non ho idea di quanto costi andare una volta da un commercialista. 
 
