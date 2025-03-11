@@ -63,6 +63,8 @@ Spesso chiaramente quello che ti arriva in entrata è meno del tasso di cambio, 
 Te le chideranno almeno 30 volte, e dovrai controllarle almeno altrettante. 
 Te le metto qua così hai un posto dove trovarle
 
+Nome della Banca: BANCA MONTE DEI PASCHI DI SIENA S.P.A.
+Indirizzo: VIA GABRIELE JANNELLI 23 80128 NAPOLI 
 Ponys Physics And Optics Naples Young students
 
 IT32O0103003406000001615601
