@@ -64,10 +64,12 @@ Te le chideranno almeno 30 volte, e dovrai controllarle almeno altrettante.
 Te le metto qua così hai un posto dove trovarle
 
 Nome della Banca: BANCA MONTE DEI PASCHI DI SIENA S.P.A.
-Indirizzo: VIA GABRIELE JANNELLI 23 80128 NAPOLI 
-Ponys Physics And Optics Naples Young students
 
-IT32O0103003406000001615601
+Indirizzo dei PONYS: VIA GABRIELE JANNELLI 23 80128 NAPOLI 
+
+Nome di chi detiene l'account: Ponys Physics And Optics Naples Young students
+
+IBAN: IT32O0103003406000001615601
   
 BIC/SWIFT: PASCITM1NA6
 
