@@ -7,9 +7,9 @@ L'anno scorso sono avanzati 2860 €. Questo implica che il fondo per i Mini Mon
 Come funzionano?
 A riunione, l* person* che vuole accedere a questi fondi deve fare richiesta formale, rigorosamente prima dell'evento, in cui spiega
 
-*     Perché vuole attendere la conferenza/summer school.
-*     Quali sono i costi che sosterrebbe
-*     Quanta parte di questi vorrebbe fosse finanziata con il fondo
+* Perché vuole attendere la conferenza/summer school.
+* Quali sono i costi che sosterrebbe
+* Quanta parte di questi vorrebbe fosse finanziata con il fondo
 
 La commissione si riunisce quanto prima, valutando attentamente la situazione, ad esempio, se sia possibile ottenere supporto in altri modi, quanto la conferenza sia importante, il costo dei trasporti. La commissione, in caso di dubbi, consulta un faculty oppure qualcuno esperto nella materia della conferenza, per una valutazione più oculata. Manda, in seguito, una mail in mailing list dove spiega
 
@@ -21,9 +21,9 @@ Nel caso un* membr* della commissione faccia richiesta dei fondi, va da se che l
 Da quanto non si usano?
 Io mi trovo nella commissione da inizio 2023, e in quel momento si proposero di occuparsene con me Kevin e Pietro. Da allora non sono mai pervenute richieste che si siano poi concertizzate. Tuttavia, nel caso di partecipazioni ai Leadership Meeting, i PONYS hanno deciso di finanziare occasionalmente alcune delle spese aggiuntive sostenute dai membri, attingendo ai fondi che utilizziamo per gli eventi. Questa cosa è conseguenza del fatto che
 
-*     I LM sono eventi in cui una persona non va in qualità di singolo, ma in rappresentanza dell'associazione.
-*     Si trattava di spese piccole.
-*     Erano spese impreviste. 
+* I LM sono eventi in cui una persona non va in qualità di singolo, ma in rappresentanza dell'associazione.
+* Si trattava di spese piccole.
+* Erano spese impreviste. 
 
 # Appunti per un tesoriere
 Un po' di appunti per come comportarsi da tesoriere. 
