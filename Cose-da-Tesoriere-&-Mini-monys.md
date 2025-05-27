@@ -20,7 +20,6 @@ La commissione presenta quindi la decisione alla prossima riunione.
 Nel caso un* membr* della commissione faccia richiesta dei fondi, va da se che la commissione delibera avverrà senza l*i.
 Da quanto non si usano?
 Io mi trovo nella commissione da inizio 2023, e in quel momento si proposero di occuparsene con me Kevin e Pietro. Da allora non sono mai pervenute richieste che si siano poi concertizzate. Tuttavia, nel caso di partecipazioni ai Leadership Meeting, i PONYS hanno deciso di finanziare occasionalmente alcune delle spese aggiuntive sostenute dai membri, attingendo ai fondi che utilizziamo per gli eventi. Questa cosa è conseguenza del fatto che
-
 * I LM sono eventi in cui una persona non va in qualità di singolo, ma in rappresentanza dell'associazione.
 * Si trattava di spese piccole.
 * Erano spese impreviste. 
