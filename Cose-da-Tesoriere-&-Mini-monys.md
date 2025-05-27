@@ -13,8 +13,7 @@ A riunione, l* person* che vuole accedere a questi fondi deve fare richiesta for
 
 La commissione si riunisce quanto prima, valutando attentamente la situazione, ad esempio, se sia possibile ottenere supporto in altri modi, quanto la conferenza sia importante, il costo dei trasporti. La commissione, in caso di dubbi, consulta un faculty oppure qualcuno esperto nella materia della conferenza, per una valutazione più oculata. Manda, in seguito, una mail in mailing list dove spiega
 
-    In caso di accettazione, le ragioni dell'accettazione e della quantità di fondi stanziati; deve spiegare, nel caso in cui lo faccia, perché ha dato meno soldi di quelli richiesti.
-    In caso di rifiuto, una motivazione valida per questo
+In caso di accettazione, le ragioni dell'accettazione e della quantità di fondi stanziati; deve spiegare, nel caso in cui lo faccia, perché ha dato meno soldi di quelli richiesti. In caso di rifiuto, una motivazione valida per questo
 
 La commissione presenta quindi la decisione alla prossima riunione.
 Nel caso un* membr* della commissione faccia richiesta dei fondi, va da se che la commissione delibera avverrà senza l*i.
