@@ -91,7 +91,7 @@ Te le metto qua così hai un posto dove trovarle
 
 Nome della Banca: BANCA MONTE DEI PASCHI DI SIENA S.P.A.
 
-Indirizzo dei PONYS: VIA GABRIELE JANNELLI 23 80128 NAPOLI 
+Indirizzo dei PONYS: Via Gabriele Jannelli 23 80128 Napoli
 
 Nome di chi detiene l'account: Ponys Physics And Optics Naples Young students
 
