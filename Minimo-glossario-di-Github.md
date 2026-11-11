@@ -61,7 +61,13 @@ Questi sono un insieme di comandi fondamentali per github. Fanne buon uso!
 
 
 ```cd "/percorso/della/tua/cartella"```     # se non sei già dentro
+
+***
+
 ```git status ```                          # 1. guarda cosa è cambiato
+***
 ```git add . ```                             # 2. prepara TUTTO (o `git add file.py` per uno solo)
+***
 ```git commit -m "descrizione breve"    ```  # 3. fotografa
+***
 ```git push    ```                          # 4. spedisci a GitHub
