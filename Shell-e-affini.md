@@ -1,1 +1,0 @@
-Questa pagina mi serve per ricordare cose che si usano per la shell, e i comandi fondamentali.
