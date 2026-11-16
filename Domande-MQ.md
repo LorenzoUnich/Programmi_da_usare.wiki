@@ -2,7 +2,7 @@
 
 ## Scattering
 
-1. Scattering quantistico (dimostrare $\frac{d \sigma}{ d \Omega}=|(f(p' \leftarrow p))|^2$
+1. Scattering quantistico (dimostrare $\frac{d \sigma}{ d \Omega}=|f(p' \leftarrow p)|^2$
 2. Operatori Moeller e operatori di Scattering
 3. Andamento asintotico autofunzioni scattering
 4. Approssimazione di Born
